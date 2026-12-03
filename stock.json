@@ -1,0 +1,1599 @@
+{
+  "items": [
+    {
+      "name": "soap",
+      "aliases": [
+        "soap",
+        "சோப்பு",
+        "sopu",
+        "soappu"
+      ],
+      "stock": 8,
+      "unit": "piece",
+      "price": 60,
+      "cost_price": 40,
+      "min_stock": 8
+    },
+    {
+      "name": "chips packet",
+      "aliases": [
+        "chips",
+        "chips packet",
+        "சிப்ஸ்"
+      ],
+      "stock": 4,
+      "unit": "packet",
+      "price": 10,
+      "cost_price": 10,
+      "min_stock": 5
+    },
+    {
+      "name": "அரிசி (rice)",
+      "aliases": [
+        "அரிசி",
+        "arisi",
+        "rice",
+        "அரிசி (rice)"
+      ],
+      "stock": 34,
+      "unit": "kg",
+      "price": 60,
+      "cost_price": 60,
+      "min_stock": 5
+    },
+    {
+      "name": "ரொட்டி (bread)",
+      "aliases": [
+        "ரொட்டி",
+        "rotti",
+        "bread",
+        "ரொட்டி (bread)"
+      ],
+      "stock": 10,
+      "unit": "piece",
+      "price": 40,
+      "cost_price": 30,
+      "min_stock": 12
+    },
+    {
+      "name": "பால் (milk)",
+      "aliases": [
+        "பால்",
+        "paal",
+        "milk",
+        "பால் (milk)"
+      ],
+      "stock": 10,
+      "unit": "packet",
+      "price": 25,
+      "cost_price": null,
+      "min_stock": 5
+    },
+    {
+      "name": "முட்டை (egg)",
+      "aliases": [
+        "முட்டை",
+        "muttai",
+        "egg",
+        "eggs",
+        "முட்டை (egg)"
+      ],
+      "stock": 29,
+      "unit": "piece",
+      "price": 8,
+      "cost_price": 5,
+      "min_stock": 29
+    },
+    {
+      "name": "Colgate paste",
+      "aliases": [
+        "colgate paste"
+      ],
+      "stock": 20,
+      "unit": "piece",
+      "price": 0,
+      "cost_price": null,
+      "min_stock": 5
+    },
+    {
+      "name": "Jim Jam",
+      "aliases": [
+        "gym jam",
+        "jim jam"
+      ],
+      "stock": 0,
+      "unit": "piece",
+      "price": 20,
+      "cost_price": null,
+      "min_stock": 5
+    },
+    {
+      "name": "ஜிம் ஜாம் biscuit",
+      "aliases": [
+        "ஜிம் ஜாம் biscuit"
+      ],
+      "stock": 0,
+      "unit": "piece",
+      "price": 30,
+      "cost_price": null,
+      "min_stock": 5
+    },
+    {
+      "name": "Jeeni",
+      "aliases": [
+        "jeeni"
+      ],
+      "stock": 0,
+      "unit": "kg",
+      "price": 60,
+      "cost_price": null,
+      "min_stock": 5
+    },
+    {
+      "name": "வெங்காயம் (onion)",
+      "aliases": [
+        "வெங்காயம்",
+        "vengayam",
+        "onion",
+        "bellary onion",
+        "வெங்காயம் (onion)"
+      ],
+      "stock": 4,
+      "unit": "kg",
+      "price": 40,
+      "cost_price": 32,
+      "min_stock": 2
+    },
+    {
+      "name": "சின்ன வெங்காயம் (small onion)",
+      "aliases": [
+        "சின்ன வெங்காயம்",
+        "chinna vengayam",
+        "small onion",
+        "shallots",
+        "sambar onion",
+        "சின்ன வெங்காயம் (small onion)"
+      ],
+      "stock": 2,
+      "unit": "kg",
+      "price": 90,
+      "cost_price": 75,
+      "min_stock": 1
+    },
+    {
+      "name": "தக்காளி (tomato)",
+      "aliases": [
+        "தக்காளி",
+        "thakkali",
+        "takkali",
+        "tomato",
+        "தக்காளி (tomato)"
+      ],
+      "stock": 3,
+      "unit": "kg",
+      "price": 30,
+      "cost_price": 24,
+      "min_stock": 2
+    },
+    {
+      "name": "உருளைக்கிழங்கு (potato)",
+      "aliases": [
+        "உருளைக்கிழங்கு",
+        "urulai",
+        "urulaikizhangu",
+        "potato",
+        "aloo",
+        "உருளைக்கிழங்கு (potato)"
+      ],
+      "stock": 3,
+      "unit": "kg",
+      "price": 40,
+      "cost_price": 32,
+      "min_stock": 2
+    },
+    {
+      "name": "கேரட் (carrot)",
+      "aliases": [
+        "கேரட்",
+        "carrot",
+        "கேரட் (carrot)"
+      ],
+      "stock": 2,
+      "unit": "kg",
+      "price": 55,
+      "cost_price": 45,
+      "min_stock": 1
+    },
+    {
+      "name": "பீன்ஸ் (beans)",
+      "aliases": [
+        "பீன்ஸ்",
+        "beans",
+        "பீன்ஸ் (beans)"
+      ],
+      "stock": 2,
+      "unit": "kg",
+      "price": 70,
+      "cost_price": 58,
+      "min_stock": 1
+    },
+    {
+      "name": "கத்திரிக்காய் (brinjal)",
+      "aliases": [
+        "கத்திரிக்காய்",
+        "kathirikai",
+        "kathirikkai",
+        "brinjal",
+        "eggplant",
+        "கத்திரிக்காய் (brinjal)"
+      ],
+      "stock": 2,
+      "unit": "kg",
+      "price": 45,
+      "cost_price": 36,
+      "min_stock": 1
+    },
+    {
+      "name": "வெண்டைக்காய் (ladies finger)",
+      "aliases": [
+        "வெண்டைக்காய்",
+        "vendakkai",
+        "vendaikai",
+        "ladies finger",
+        "okra",
+        "வெண்டைக்காய் (ladies finger)"
+      ],
+      "stock": 2,
+      "unit": "kg",
+      "price": 50,
+      "cost_price": 40,
+      "min_stock": 1
+    },
+    {
+      "name": "முட்டைகோஸ் (cabbage)",
+      "aliases": [
+        "முட்டைகோஸ்",
+        "muttaikose",
+        "muttai kose",
+        "cabbage",
+        "முட்டைகோஸ் (cabbage)"
+      ],
+      "stock": 2,
+      "unit": "kg",
+      "price": 35,
+      "cost_price": 28,
+      "min_stock": 1
+    },
+    {
+      "name": "பீட்ரூட் (beetroot)",
+      "aliases": [
+        "பீட்ரூட்",
+        "beetroot",
+        "பீட்ரூட் (beetroot)"
+      ],
+      "stock": 2,
+      "unit": "kg",
+      "price": 45,
+      "cost_price": 36,
+      "min_stock": 1
+    },
+    {
+      "name": "பச்சை மிளகாய் (green chilli)",
+      "aliases": [
+        "பச்சை மிளகாய்",
+        "pachai milagai",
+        "green chilli",
+        "green chili",
+        "பச்சை மிளகாய் (green chilli)"
+      ],
+      "stock": 1,
+      "unit": "kg",
+      "price": 80,
+      "cost_price": 65,
+      "min_stock": 1
+    },
+    {
+      "name": "முருங்கைக்காய் (drumstick)",
+      "aliases": [
+        "முருங்கைக்காய்",
+        "murungakkai",
+        "murungaikai",
+        "drumstick",
+        "முருங்கைக்காய் (drumstick)"
+      ],
+      "stock": 1,
+      "unit": "kg",
+      "price": 90,
+      "cost_price": 72,
+      "min_stock": 1
+    },
+    {
+      "name": "இஞ்சி (ginger)",
+      "aliases": [
+        "இஞ்சி",
+        "inji",
+        "ginger",
+        "இஞ்சி (ginger)"
+      ],
+      "stock": 1,
+      "unit": "kg",
+      "price": 200,
+      "cost_price": 170,
+      "min_stock": 1
+    },
+    {
+      "name": "பூண்டு (garlic)",
+      "aliases": [
+        "பூண்டு",
+        "poondu",
+        "garlic",
+        "பூண்டு (garlic)"
+      ],
+      "stock": 1,
+      "unit": "kg",
+      "price": 300,
+      "cost_price": 250,
+      "min_stock": 1
+    },
+    {
+      "name": "கொத்தமல்லி (coriander leaves)",
+      "aliases": [
+        "கொத்தமல்லி",
+        "kothamalli",
+        "coriander leaves",
+        "coriander",
+        "கொத்தமல்லி (coriander leaves)"
+      ],
+      "stock": 5,
+      "unit": "piece",
+      "price": 10,
+      "cost_price": 7,
+      "min_stock": 3
+    },
+    {
+      "name": "கறிவேப்பிலை (curry leaves)",
+      "aliases": [
+        "கறிவேப்பிலை",
+        "karuveppilai",
+        "kariveppilai",
+        "curry leaves",
+        "கறிவேப்பிலை (curry leaves)"
+      ],
+      "stock": 5,
+      "unit": "piece",
+      "price": 5,
+      "cost_price": 3,
+      "min_stock": 3
+    },
+    {
+      "name": "தேங்காய் (coconut)",
+      "aliases": [
+        "தேங்காய்",
+        "thengai",
+        "coconut",
+        "தேங்காய் (coconut)"
+      ],
+      "stock": 5,
+      "unit": "piece",
+      "price": 30,
+      "cost_price": 24,
+      "min_stock": 3
+    },
+    {
+      "name": "எலுமிச்சை (lemon)",
+      "aliases": [
+        "எலுமிச்சை",
+        "elumichai",
+        "lemon",
+        "எலுமிச்சை (lemon)"
+      ],
+      "stock": 10,
+      "unit": "piece",
+      "price": 5,
+      "cost_price": 3,
+      "min_stock": 5
+    },
+    {
+      "name": "வாழைப்பழம் (banana)",
+      "aliases": [
+        "வாழைப்பழம்",
+        "vazhaipazham",
+        "valaipazham",
+        "banana",
+        "வாழைப்பழம் (banana)"
+      ],
+      "stock": 2,
+      "unit": "dozen",
+      "price": 60,
+      "cost_price": 50,
+      "min_stock": 1
+    },
+    {
+      "name": "பொன்னி அரிசி (ponni rice)",
+      "aliases": [
+        "பொன்னி அரிசி",
+        "ponni arisi",
+        "ponni rice",
+        "ponni",
+        "பொன்னி அரிசி (ponni rice)"
+      ],
+      "stock": 10,
+      "unit": "kg",
+      "price": 62,
+      "cost_price": 54,
+      "min_stock": 5
+    },
+    {
+      "name": "சர்க்கரை (sugar)",
+      "aliases": [
+        "சர்க்கரை",
+        "sakkarai",
+        "sugar",
+        "seeni",
+        "சர்க்கரை (sugar)"
+      ],
+      "stock": 5,
+      "unit": "kg",
+      "price": 46,
+      "cost_price": 42,
+      "min_stock": 3
+    },
+    {
+      "name": "கோதுமை மாவு (atta)",
+      "aliases": [
+        "கோதுமை மாவு",
+        "godhumai maavu",
+        "atta",
+        "wheat flour",
+        "கோதுமை மாவு (atta)"
+      ],
+      "stock": 4,
+      "unit": "kg",
+      "price": 48,
+      "cost_price": 42,
+      "min_stock": 2
+    },
+    {
+      "name": "மைதா (maida)",
+      "aliases": [
+        "மைதா",
+        "maida",
+        "மைதா (maida)"
+      ],
+      "stock": 2,
+      "unit": "kg",
+      "price": 44,
+      "cost_price": 38,
+      "min_stock": 1
+    },
+    {
+      "name": "ரவை (rava)",
+      "aliases": [
+        "ரவை",
+        "ravai",
+        "rava",
+        "sooji",
+        "ரவை (rava)"
+      ],
+      "stock": 2,
+      "unit": "kg",
+      "price": 52,
+      "cost_price": 45,
+      "min_stock": 1
+    },
+    {
+      "name": "அரிசி மாவு (rice flour)",
+      "aliases": [
+        "அரிசி மாவு",
+        "arisi maavu",
+        "rice flour",
+        "அரிசி மாவு (rice flour)"
+      ],
+      "stock": 2,
+      "unit": "kg",
+      "price": 55,
+      "cost_price": 46,
+      "min_stock": 1
+    },
+    {
+      "name": "கடலை மாவு (besan)",
+      "aliases": [
+        "கடலை மாவு",
+        "kadalai maavu",
+        "besan",
+        "gram flour",
+        "கடலை மாவு (besant)",
+        "கடலை மாவு (besan)"
+      ],
+      "stock": 2,
+      "unit": "kg",
+      "price": 100,
+      "cost_price": 88,
+      "min_stock": 1
+    },
+    {
+      "name": "துவரம் பருப்பு (toor dal)",
+      "aliases": [
+        "துவரம் பருப்பு",
+        "thuvaram paruppu",
+        "toor dal",
+        "tur dal",
+        "paruppu",
+        "துவரம் பருப்பு (toor dal)"
+      ],
+      "stock": 4,
+      "unit": "kg",
+      "price": 150,
+      "cost_price": 135,
+      "min_stock": 2
+    },
+    {
+      "name": "உளுத்தம் பருப்பு (urad dal)",
+      "aliases": [
+        "உளுத்தம் பருப்பு",
+        "ulutham paruppu",
+        "urad dal",
+        "ulundhu",
+        "உளுத்தம் பருப்பு (urad dal)"
+      ],
+      "stock": 3,
+      "unit": "kg",
+      "price": 140,
+      "cost_price": 125,
+      "min_stock": 2
+    },
+    {
+      "name": "பாசிப்பருப்பு (moong dal)",
+      "aliases": [
+        "பாசிப்பருப்பு",
+        "pasi paruppu",
+        "moong dal",
+        "green gram dal",
+        "பாசிப்பருப்பு (moong dal)"
+      ],
+      "stock": 2,
+      "unit": "kg",
+      "price": 130,
+      "cost_price": 115,
+      "min_stock": 1
+    },
+    {
+      "name": "கடலைப்பருப்பு (chana dal)",
+      "aliases": [
+        "கடலைப்பருப்பு",
+        "kadalai paruppu",
+        "chana dal",
+        "கடலைப்பருப்பு (chana dal)"
+      ],
+      "stock": 2,
+      "unit": "kg",
+      "price": 100,
+      "cost_price": 88,
+      "min_stock": 1
+    },
+    {
+      "name": "நிலக்கடலை (groundnut)",
+      "aliases": [
+        "நிலக்கடலை",
+        "nilakadalai",
+        "verkadalai",
+        "groundnut",
+        "peanut",
+        "நிலக்கடலை (groundnut)"
+      ],
+      "stock": 2,
+      "unit": "kg",
+      "price": 140,
+      "cost_price": 120,
+      "min_stock": 1
+    },
+    {
+      "name": "உப்பு (salt)",
+      "aliases": [
+        "உப்பு",
+        "uppu",
+        "salt",
+        "உப்பு (salt)"
+      ],
+      "stock": 6,
+      "unit": "packet",
+      "price": 25,
+      "cost_price": 20,
+      "min_stock": 3
+    },
+    {
+      "name": "வெல்லம் (jaggery)",
+      "aliases": [
+        "வெல்லம்",
+        "vellam",
+        "jaggery",
+        "வெல்லம் (jaggery)"
+      ],
+      "stock": 2,
+      "unit": "kg",
+      "price": 70,
+      "cost_price": 58,
+      "min_stock": 1
+    },
+    {
+      "name": "புளி (tamarind)",
+      "aliases": [
+        "புளி",
+        "puli",
+        "tamarind",
+        "புளி (tamarind)"
+      ],
+      "stock": 1,
+      "unit": "kg",
+      "price": 240,
+      "cost_price": 200,
+      "min_stock": 1
+    },
+    {
+      "name": "வத்தல் மிளகாய் (dry chilli)",
+      "aliases": [
+        "வத்தல் மிளகாய்",
+        "vathal milagai",
+        "dry chilli",
+        "red chilli",
+        "வத்தல் மிளகாய் (dry chilli)"
+      ],
+      "stock": 1,
+      "unit": "kg",
+      "price": 350,
+      "cost_price": 300,
+      "min_stock": 1
+    },
+    {
+      "name": "கடுகு (mustard)",
+      "aliases": [
+        "கடுகு",
+        "kadugu",
+        "mustard",
+        "கடுகு (mustard)"
+      ],
+      "stock": 1,
+      "unit": "kg",
+      "price": 120,
+      "cost_price": 100,
+      "min_stock": 1
+    },
+    {
+      "name": "சீரகம் (cumin)",
+      "aliases": [
+        "சீரகம்",
+        "seeragam",
+        "jeeragam",
+        "cumin",
+        "jeera",
+        "சீரகம் (cumin)"
+      ],
+      "stock": 3,
+      "unit": "packet",
+      "price": 40,
+      "cost_price": 32,
+      "min_stock": 2
+    },
+    {
+      "name": "மஞ்சள் தூள் (turmeric powder)",
+      "aliases": [
+        "மஞ்சள் தூள்",
+        "manjal thool",
+        "manjal powder",
+        "turmeric",
+        "மஞ்சள் தூள் (turmeric powder)",
+        "turmeric powder"
+      ],
+      "stock": 6,
+      "unit": "packet",
+      "price": 20,
+      "cost_price": 16,
+      "min_stock": 3
+    },
+    {
+      "name": "மிளகாய் தூள் (chilli powder)",
+      "aliases": [
+        "மிளகாய் தூள்",
+        "milagai thool",
+        "chilli powder",
+        "chili powder",
+        "மிளகாய் தூள் (chilli powder)"
+      ],
+      "stock": 5,
+      "unit": "packet",
+      "price": 35,
+      "cost_price": 28,
+      "min_stock": 3
+    },
+    {
+      "name": "சாம்பார் பொடி (sambar powder)",
+      "aliases": [
+        "சாம்பார் பொடி",
+        "sambar podi",
+        "sambar powder",
+        "சாம்பார் பொடி (sambar powder)"
+      ],
+      "stock": 5,
+      "unit": "packet",
+      "price": 30,
+      "cost_price": 24,
+      "min_stock": 3
+    },
+    {
+      "name": "அப்பளம் (papad)",
+      "aliases": [
+        "அப்பளம்",
+        "appalam",
+        "papad",
+        "papadam",
+        "அப்பளம் (papad)"
+      ],
+      "stock": 3,
+      "unit": "packet",
+      "price": 30,
+      "cost_price": 24,
+      "min_stock": 2
+    },
+    {
+      "name": "சேமியா (vermicelli)",
+      "aliases": [
+        "சேமியா",
+        "semiya",
+        "vermicelli",
+        "சேமியா (vermicelli)"
+      ],
+      "stock": 4,
+      "unit": "packet",
+      "price": 25,
+      "cost_price": 20,
+      "min_stock": 2
+    },
+    {
+      "name": "மேகி நூடுல்ஸ் (maggi noodles)",
+      "aliases": [
+        "மேகி",
+        "maggi",
+        "noodles",
+        "maggi noodles",
+        "மேகி நூடுல்ஸ் (maggi noodles)",
+        "மேகி நூடுல்ஸ்"
+      ],
+      "stock": 8,
+      "unit": "packet",
+      "price": 14,
+      "cost_price": 12,
+      "min_stock": 4
+    },
+    {
+      "name": "சூரியகாந்தி எண்ணெய் (sunflower oil)",
+      "aliases": [
+        "சூரியகாந்தி எண்ணெய்",
+        "sooriyakanthi ennai",
+        "sunflower oil",
+        "cooking oil",
+        "refined oil",
+        "சூரியகாந்தி எண்ணெய் (sunflower oil)"
+      ],
+      "stock": 4,
+      "unit": "litre",
+      "price": 140,
+      "cost_price": 125,
+      "min_stock": 2
+    },
+    {
+      "name": "கடலை எண்ணெய் (groundnut oil)",
+      "aliases": [
+        "கடலை எண்ணெய்",
+        "kadalai ennai",
+        "groundnut oil",
+        "peanut oil",
+        "கடலை எண்ணெய் (groundnut oil)"
+      ],
+      "stock": 2,
+      "unit": "litre",
+      "price": 220,
+      "cost_price": 195,
+      "min_stock": 1
+    },
+    {
+      "name": "நல்லெண்ணெய் (gingelly oil)",
+      "aliases": [
+        "நல்லெண்ணெய்",
+        "nallennai",
+        "gingelly oil",
+        "sesame oil",
+        "நல்லெண்ணெய் (gingelly oil)"
+      ],
+      "stock": 2,
+      "unit": "litre",
+      "price": 450,
+      "cost_price": 400,
+      "min_stock": 1
+    },
+    {
+      "name": "தேங்காய் எண்ணெய் (coconut oil)",
+      "aliases": [
+        "தேங்காய் எண்ணெய்",
+        "thengai ennai",
+        "coconut oil",
+        "தேங்காய் எண்ணெய் (coconut oil)"
+      ],
+      "stock": 3,
+      "unit": "piece",
+      "price": 150,
+      "cost_price": 130,
+      "min_stock": 2
+    },
+    {
+      "name": "நெய் (ghee)",
+      "aliases": [
+        "நெய்",
+        "nei",
+        "ghee",
+        "நெய் (ghee)"
+      ],
+      "stock": 3,
+      "unit": "piece",
+      "price": 135,
+      "cost_price": 118,
+      "min_stock": 2
+    },
+    {
+      "name": "தயிர் (curd)",
+      "aliases": [
+        "தயிர்",
+        "thayir",
+        "curd",
+        "yogurt",
+        "தயிர் (curd)"
+      ],
+      "stock": 5,
+      "unit": "packet",
+      "price": 28,
+      "cost_price": 24,
+      "min_stock": 3
+    },
+    {
+      "name": "பன் (bun)",
+      "aliases": [
+        "பன்",
+        "bun",
+        "பன் (bun)"
+      ],
+      "stock": 6,
+      "unit": "piece",
+      "price": 10,
+      "cost_price": 7,
+      "min_stock": 3
+    },
+    {
+      "name": "டீ தூள் (tea powder)",
+      "aliases": [
+        "டீ தூள்",
+        "tea thool",
+        "tea powder",
+        "chai powder",
+        "டீ தூள் (tea powder)"
+      ],
+      "stock": 3,
+      "unit": "packet",
+      "price": 120,
+      "cost_price": 100,
+      "min_stock": 2
+    },
+    {
+      "name": "காபி தூள் (coffee powder)",
+      "aliases": [
+        "காபி தூள்",
+        "coffee thool",
+        "coffee powder",
+        "காபி தூள் (coffee powder)"
+      ],
+      "stock": 3,
+      "unit": "packet",
+      "price": 70,
+      "cost_price": 58,
+      "min_stock": 2
+    },
+    {
+      "name": "குளிர்பானம் (cool drink)",
+      "aliases": [
+        "குளிர்பானம்",
+        "cool drink",
+        "cold drink",
+        "soft drink",
+        "pepsi",
+        "sprite",
+        "குளிர்பானம் (cool drink)"
+      ],
+      "stock": 6,
+      "unit": "piece",
+      "price": 40,
+      "cost_price": 34,
+      "min_stock": 3
+    },
+    {
+      "name": "தண்ணீர் பாட்டில் (water bottle)",
+      "aliases": [
+        "தண்ணீர் பாட்டில்",
+        "thanni bottle",
+        "water bottle",
+        "mineral water",
+        "தண்ணீர் பாட்டில் (water bottle)"
+      ],
+      "stock": 6,
+      "unit": "piece",
+      "price": 20,
+      "cost_price": 14,
+      "min_stock": 3
+    },
+    {
+      "name": "லேஸ் சிப்ஸ் (Lays chips)",
+      "aliases": [
+        "லேஸ்",
+        "lays",
+        "lays chips",
+        "லேஸ் சிப்ஸ் (lays chips)",
+        "லேஸ் சிப்ஸ்"
+      ],
+      "stock": 6,
+      "unit": "packet",
+      "price": 20,
+      "cost_price": 17,
+      "min_stock": 3
+    },
+    {
+      "name": "குர்குரே (Kurkure)",
+      "aliases": [
+        "குர்குரே",
+        "kurkure",
+        "குர்குரே (kurkure)"
+      ],
+      "stock": 6,
+      "unit": "packet",
+      "price": 20,
+      "cost_price": 17,
+      "min_stock": 3
+    },
+    {
+      "name": "வாழைக்காய் சிப்ஸ் (banana chips)",
+      "aliases": [
+        "வாழைக்காய் சிப்ஸ்",
+        "vazhakkai chips",
+        "banana chips",
+        "வாழைக்காய் சிப்ஸ் (banana chips)"
+      ],
+      "stock": 4,
+      "unit": "packet",
+      "price": 30,
+      "cost_price": 24,
+      "min_stock": 2
+    },
+    {
+      "name": "பார்லே ஜி (Parle-G biscuit)",
+      "aliases": [
+        "பார்லே",
+        "parle g",
+        "parle-g",
+        "parle",
+        "பார்லே ஜி (parle-g biscuit)",
+        "பார்லே ஜி",
+        "parle-g biscuit"
+      ],
+      "stock": 10,
+      "unit": "packet",
+      "price": 10,
+      "cost_price": 8,
+      "min_stock": 5
+    },
+    {
+      "name": "குட் டே பிஸ்கட் (Good Day biscuit)",
+      "aliases": [
+        "குட் டே",
+        "good day",
+        "gud day",
+        "குட் டே பிஸ்கட் (good day biscuit)",
+        "குட் டே பிஸ்கட்",
+        "good day biscuit"
+      ],
+      "stock": 5,
+      "unit": "packet",
+      "price": 30,
+      "cost_price": 25,
+      "min_stock": 3
+    },
+    {
+      "name": "மேரி பிஸ்கட் (Marie biscuit)",
+      "aliases": [
+        "மேரி",
+        "marie",
+        "marie biscuit",
+        "மேரி பிஸ்கட் (marie biscuit)",
+        "மேரி பிஸ்கட்"
+      ],
+      "stock": 5,
+      "unit": "packet",
+      "price": 25,
+      "cost_price": 20,
+      "min_stock": 3
+    },
+    {
+      "name": "கிரீம் பிஸ்கட் (cream biscuit)",
+      "aliases": [
+        "கிரீம் பிஸ்கட்",
+        "cream biscuit",
+        "bourbon",
+        "கிரீம் பிஸ்கட் (cream biscuit)"
+      ],
+      "stock": 4,
+      "unit": "packet",
+      "price": 30,
+      "cost_price": 25,
+      "min_stock": 2
+    },
+    {
+      "name": "முறுக்கு (murukku)",
+      "aliases": [
+        "முறுக்கு",
+        "murukku",
+        "murukkku",
+        "முறுக்கு (murukku)"
+      ],
+      "stock": 4,
+      "unit": "packet",
+      "price": 30,
+      "cost_price": 24,
+      "min_stock": 2
+    },
+    {
+      "name": "மிக்சர் (mixture)",
+      "aliases": [
+        "மிக்சர்",
+        "mixture",
+        "mixer",
+        "மிக்சர் (mixture)"
+      ],
+      "stock": 4,
+      "unit": "packet",
+      "price": 30,
+      "cost_price": 24,
+      "min_stock": 2
+    },
+    {
+      "name": "டைரி மில்க் (Dairy Milk chocolate)",
+      "aliases": [
+        "டைரி மில்க்",
+        "dairy milk",
+        "chocolate",
+        "டைரி மில்க் (dairy milk chocolate)",
+        "dairy milk chocolate"
+      ],
+      "stock": 8,
+      "unit": "piece",
+      "price": 20,
+      "cost_price": 17,
+      "min_stock": 4
+    },
+    {
+      "name": "மிட்டாய் (candy)",
+      "aliases": [
+        "மிட்டாய்",
+        "mittai",
+        "candy",
+        "toffee",
+        "மிட்டாய் (candy)"
+      ],
+      "stock": 20,
+      "unit": "piece",
+      "price": 2,
+      "cost_price": 1,
+      "min_stock": 10
+    },
+    {
+      "name": "லைஃப்பாய் சோப்பு (Lifebuoy soap)",
+      "aliases": [
+        "லைஃப்பாய்",
+        "lifebuoy",
+        "life buoy",
+        "லைஃப்பாய் சோப்பு (lifebuoy soap)",
+        "லைஃப்பாய் சோப்பு",
+        "lifebuoy soap"
+      ],
+      "stock": 6,
+      "unit": "piece",
+      "price": 36,
+      "cost_price": 31,
+      "min_stock": 3
+    },
+    {
+      "name": "லக்ஸ் சோப்பு (Lux soap)",
+      "aliases": [
+        "லக்ஸ்",
+        "lux",
+        "lux soap",
+        "லக்ஸ் சோப்பு (lux soap)",
+        "லக்ஸ் சோப்பு"
+      ],
+      "stock": 4,
+      "unit": "piece",
+      "price": 40,
+      "cost_price": 34,
+      "min_stock": 2
+    },
+    {
+      "name": "சந்தூர் சோப்பு (Santoor soap)",
+      "aliases": [
+        "சந்தூர்",
+        "santoor",
+        "சந்தூர் சோப்பு (santoor soap)",
+        "சந்தூர் சோப்பு",
+        "santoor soap"
+      ],
+      "stock": 4,
+      "unit": "piece",
+      "price": 40,
+      "cost_price": 34,
+      "min_stock": 2
+    },
+    {
+      "name": "ஷாம்பு சாஷே (shampoo sachet)",
+      "aliases": [
+        "ஷாம்பு",
+        "shampoo",
+        "shampoo sachet",
+        "sachet",
+        "ஷாம்பு சாஷே (shampoo sachet)",
+        "ஷாம்பு சாஷே"
+      ],
+      "stock": 20,
+      "unit": "piece",
+      "price": 2,
+      "cost_price": 1,
+      "min_stock": 10
+    },
+    {
+      "name": "பற்பசை (toothpaste)",
+      "aliases": [
+        "பற்பசை",
+        "tooth paste",
+        "toothpaste",
+        "colgate toothpaste",
+        "பற்பசை (toothpaste)"
+      ],
+      "stock": 4,
+      "unit": "piece",
+      "price": 65,
+      "cost_price": 56,
+      "min_stock": 2
+    },
+    {
+      "name": "க்ளோஸ்அப் பற்பசை (Closeup toothpaste)",
+      "aliases": [
+        "க்ளோஸ்அப்",
+        "closeup",
+        "close up",
+        "closeup toothpaste",
+        "க்ளோஸ்அப் பற்பசை (closeup toothpaste)",
+        "க்ளோஸ்அப் பற்பசை"
+      ],
+      "stock": 3,
+      "unit": "piece",
+      "price": 70,
+      "cost_price": 60,
+      "min_stock": 2
+    },
+    {
+      "name": "பிரஷ் (toothbrush)",
+      "aliases": [
+        "பிரஷ்",
+        "toothbrush",
+        "brush",
+        "பிரஷ் (toothbrush)"
+      ],
+      "stock": 4,
+      "unit": "piece",
+      "price": 25,
+      "cost_price": 20,
+      "min_stock": 2
+    },
+    {
+      "name": "துணி சோப்பு பவுடர் (washing powder)",
+      "aliases": [
+        "சோப்பு பவுடர்",
+        "washing powder",
+        "surf",
+        "detergent powder",
+        "wheel",
+        "துணி சோப்பு பவுடர் (washing powder)",
+        "துணி சோப்பு பவுடர்"
+      ],
+      "stock": 4,
+      "unit": "packet",
+      "price": 55,
+      "cost_price": 46,
+      "min_stock": 2
+    },
+    {
+      "name": "துணி சோப்பு கட்டி (detergent bar)",
+      "aliases": [
+        "துணி சோப்பு",
+        "detergent bar",
+        "rin bar",
+        "washing bar",
+        "துணி சோப்பு கட்டி (detergent bar)",
+        "துணி சோப்பு கட்டி"
+      ],
+      "stock": 6,
+      "unit": "piece",
+      "price": 20,
+      "cost_price": 16,
+      "min_stock": 3
+    },
+    {
+      "name": "விம் பார் (Vim bar)",
+      "aliases": [
+        "விம்",
+        "vim",
+        "vim bar",
+        "dishwash bar",
+        "விம் பார் (vim bar)",
+        "விம் பார்"
+      ],
+      "stock": 6,
+      "unit": "piece",
+      "price": 10,
+      "cost_price": 8,
+      "min_stock": 3
+    },
+    {
+      "name": "தேங்காய் எண்ணெய் சிறியது (hair oil)",
+      "aliases": [
+        "பாராசூட்",
+        "parachute",
+        "hair oil",
+        "தேங்காய் எண்ணெய் சிறியது (hair oil)",
+        "தேங்காய் எண்ணெய் சிறியது"
+      ],
+      "stock": 3,
+      "unit": "piece",
+      "price": 45,
+      "cost_price": 38,
+      "min_stock": 2
+    },
+    {
+      "name": "தீப்பெட்டி (matchbox)",
+      "aliases": [
+        "தீப்பெட்டி",
+        "theepettii",
+        "theepetti",
+        "matchbox",
+        "match box",
+        "matches",
+        "தீப்பெட்டி (matchbox)"
+      ],
+      "stock": 10,
+      "unit": "piece",
+      "price": 2,
+      "cost_price": 1,
+      "min_stock": 5
+    },
+    {
+      "name": "மெழுகுவர்த்தி (candle)",
+      "aliases": [
+        "மெழுகுவர்த்தி",
+        "mezhugu vathi",
+        "candle",
+        "மெழுகுவர்த்தி (candle)"
+      ],
+      "stock": 4,
+      "unit": "packet",
+      "price": 20,
+      "cost_price": 16,
+      "min_stock": 2
+    },
+    {
+      "name": "ஊதுபத்தி (agarbatti)",
+      "aliases": [
+        "ஊதுபத்தி",
+        "oodhu bathi",
+        "agarbatti",
+        "incense",
+        "ஊதுபத்தி (agarbatti)"
+      ],
+      "stock": 8,
+      "unit": "packet",
+      "price": 10,
+      "cost_price": 8,
+      "min_stock": 4
+    },
+    {
+      "name": "கற்பூரம் (camphor)",
+      "aliases": [
+        "கற்பூரம்",
+        "karpooram",
+        "camphor",
+        "கற்பூரம் (camphor)"
+      ],
+      "stock": 6,
+      "unit": "packet",
+      "price": 10,
+      "cost_price": 8,
+      "min_stock": 3
+    }
+  ],
+  "sales": [
+    {
+      "items": [
+        {
+          "name": "அரிசி (rice)",
+          "qty": 10,
+          "unit": "kg"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "name": "அரிசி (rice)",
+          "qty": 2,
+          "unit": "kg"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "name": "chips packet",
+          "qty": 2,
+          "unit": "packet"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "name": "soap",
+          "qty": 10,
+          "unit": "piece"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "name": "soap",
+          "qty": 1,
+          "unit": "piece",
+          "price": 10
+        },
+        {
+          "name": "chips packet",
+          "qty": 2,
+          "unit": "piece",
+          "price": 10
+        },
+        {
+          "name": "அரிசி (rice)",
+          "qty": 1,
+          "unit": "piece",
+          "price": 60
+        }
+      ],
+      "total": 90,
+      "ts": "2026-12-03T11:25:26"
+    },
+    {
+      "items": [
+        {
+          "name": "soap",
+          "qty": 1,
+          "unit": "piece",
+          "price": 50
+        }
+      ],
+      "total": 50,
+      "ts": "2026-12-03T11:28:14"
+    },
+    {
+      "items": [
+        {
+          "name": "soap",
+          "qty": 2,
+          "unit": "piece",
+          "price": 50
+        },
+        {
+          "name": "ரொட்டி (bread)",
+          "qty": 1,
+          "unit": "piece",
+          "price": 40
+        }
+      ],
+      "total": 140,
+      "ts": "2026-12-03T11:30:21"
+    },
+    {
+      "items": [
+        {
+          "name": "soap",
+          "qty": 3,
+          "unit": "piece",
+          "price": 50
+        }
+      ],
+      "total": 150,
+      "ts": "2026-12-03T11:32:40"
+    },
+    {
+      "items": [
+        {
+          "name": "soap",
+          "qty": 1,
+          "unit": "kg",
+          "price": 50
+        },
+        {
+          "name": "அரிசி (rice)",
+          "qty": 2,
+          "unit": "kg",
+          "price": 60
+        }
+      ],
+      "total": 170,
+      "ts": "2026-12-03T11:35:45"
+    },
+    {
+      "items": [
+        {
+          "name": "chips packet",
+          "qty": 4,
+          "unit": "piece",
+          "price": 10
+        }
+      ],
+      "total": 40,
+      "ts": "2026-12-03T11:40:34"
+    },
+    {
+      "items": [
+        {
+          "name": "chips packet",
+          "qty": 1,
+          "unit": "piece",
+          "price": 10
+        },
+        {
+          "name": "அரிசி (rice)",
+          "qty": 1,
+          "unit": "piece",
+          "price": 60
+        },
+        {
+          "name": "ரொட்டி (bread)",
+          "qty": 1,
+          "unit": "piece",
+          "price": 40
+        }
+      ],
+      "total": 110,
+      "ts": "2026-12-03T11:44:51"
+    },
+    {
+      "items": [
+        {
+          "name": "soap",
+          "qty": 8,
+          "unit": "piece",
+          "price": 50
+        }
+      ],
+      "total": 400,
+      "ts": "2026-12-03T11:46:55"
+    },
+    {
+      "items": [
+        {
+          "name": "chips packet",
+          "qty": 1,
+          "unit": "packet",
+          "price": 10
+        },
+        {
+          "name": "முட்டை (egg)",
+          "qty": 1,
+          "unit": "piece",
+          "price": 6
+        }
+      ],
+      "total": 16,
+      "ts": "2026-12-03T11:53:27"
+    },
+    {
+      "items": [
+        {
+          "name": "Colgate paste",
+          "qty": 2,
+          "unit": "piece",
+          "price": 0
+        }
+      ],
+      "total": 0,
+      "ts": "2026-12-03T12:15:04"
+    },
+    {
+      "items": [
+        {
+          "name": "Gym Jam",
+          "qty": 1,
+          "unit": "piece",
+          "price": 20
+        }
+      ],
+      "total": 20,
+      "ts": "2026-12-03T12:19:31"
+    },
+    {
+      "items": [
+        {
+          "name": "ஜிம் ஜாம் biscuit",
+          "qty": 1,
+          "unit": "piece",
+          "price": 30
+        }
+      ],
+      "total": 30,
+      "ts": "2026-12-03T12:38:49"
+    },
+    {
+      "items": [
+        {
+          "name": "Jeeni",
+          "qty": 1,
+          "unit": "kg",
+          "price": 60
+        }
+      ],
+      "total": 60,
+      "ts": "2026-12-03T12:43:24"
+    }
+  ],
+  "udhaar": {},
+  "customers": {
+    "arsath": {
+      "phone": "6380588130",
+      "limit": 0
+    },
+    "vicky": {
+      "phone": "6374779057",
+      "limit": 0
+    }
+  },
+  "expenses": [
+    {
+      "amount": 200,
+      "note": "EB BILL",
+      "ts": "2026-12-03T11:20:49"
+    }
+  ],
+  "wastage": [
+    {
+      "name": "chips packet",
+      "qty": 1,
+      "unit": "piece",
+      "loss": 10,
+      "ts": "2026-12-03T12:06:29"
+    },
+    {
+      "name": "soap",
+      "qty": 1,
+      "unit": "piece",
+      "loss": 10,
+      "ts": "2026-12-03T12:37:41"
+    }
+  ],
+  "written_off": 0,
+  "units_v2": true,
+  "settings": {
+    "owner_phone": "6380588130"
+  }
+}
