@@ -193,23 +193,23 @@ Every screenshot is from the running app with sample data. The demo shop is "Lak
 
 | Opening | Home, Tamil |
 | --- | --- |
-| <img src="anon_voice_1_opening.png.jpeg" width="240" alt="Opening screen with the awning logo, Anon Voice, Speak. Bill. Done."> | <img src="anon_voice_2_home_tamil.png.jpeg" width="240" alt="Home page in Tamil with today's profit and sales"> |
+| <img src="screenshots/anon_voice_1_opening.png.jpeg" width="240" alt="Opening screen with the awning logo, Anon Voice, Speak. Bill. Done."> | <img src="screenshots/anon_voice_2_home_tamil.png.jpeg" width="240" alt="Home page in Tamil with today's profit and sales"> |
 
 | Home, English | Bill |
 | --- | --- |
-| <img src="anon_voice_3_home_english.png.jpeg" width="240" alt="Home page in English with today's profit and sales"> | <img src="anon_voice_4_bill.png.jpeg" width="240" alt="Bill page with three items and the total"> |
+| <img src="screenshots/anon_voice_3_home_english.png.jpeg" width="240" alt="Home page in English with today's profit and sales"> | <img src="screenshots/anon_voice_4_bill.png.jpeg" width="240" alt="Bill page with three items and the total"> |
 
 | Customers | Stock |
 | --- | --- |
-| <img src="anon_voice_5_customers.png.jpeg" width="240" alt="Customers page with the saved customers"> | <img src="anon_voice_6_stock.png.jpeg" width="240" alt="Stock page with the product list"> |
+| <img src="screenshots/anon_voice_5_customers.png.jpeg" width="240" alt="Customers page with the saved customers"> | <img src="screenshots/anon_voice_6_stock.png.jpeg" width="240" alt="Stock page with the product list"> |
 
 | Low stock | Profile |
 | --- | --- |
-| <img src="anon_voice_8_low_stock.png.jpeg" width="240" alt="Stock filtered to low stock, with the filter menu open"> | <img src="anon_voice_7_profile.png.jpeg" width="240" alt="Profile page with the shop name, backup and theme"> |
+| <img src="screenshots/anon_voice_8_low_stock.png.jpeg" width="240" alt="Stock filtered to low stock, with the filter menu open"> | <img src="screenshots/anon_voice_7_profile.png.jpeg" width="240" alt="Profile page with the shop name, backup and theme"> |
 
 | Bill share | |
 | --- | --- |
-| <img src="anon_voice_9_bill_share.png.jpeg" width="240" alt="Bill ready card with the bill preview and the share buttons"> | |
+| <img src="screenshots/anon_voice_9_bill_share.png.jpeg" width="240" alt="Bill ready card with the bill preview and the share buttons"> | |
 
 ## A note on the numbers
 
