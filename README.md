@@ -189,23 +189,27 @@ On Windows, if `python` opens the Microsoft Store, use `py -m uvicorn main:app -
 
 ## Screenshots
 
-Every screenshot is from the running app with sample data. The demo shop is "Lakshmi Stores" and the profile name is "anon". No real shop, customer or phone number is shown. These seven are taken in a phone sized window; the laptop layout is the same pages at a wider size.
+Every screenshot is from the running app with sample data. The demo shop is "Lakshmi Stores" and the profile name is "anon". No real shop, customer or phone number is shown. These are taken in the laptop layout, 1366 wide. Home is shown in both Tamil and English; the other pages are in English.
 
 | Opening | Home, Tamil |
 | --- | --- |
-| <img src="screenshots/anon_voice_1_opening.png" width="240" alt="Opening screen with the awning logo, Anon Voice, Speak. Bill. Done."> | <img src="screenshots/anon_voice_2_home_tamil.png" width="240" alt="Home page in Tamil with today's profit and sales"> |
+| <img src="anon_voice_1_opening.png" width="240" alt="Opening screen with the awning logo, Anon Voice, Speak. Bill. Done."> | <img src="anon_voice_2_home_tamil.png" width="240" alt="Home page in Tamil with today's profit and sales"> |
 
 | Home, English | Bill |
 | --- | --- |
-| <img src="screenshots/anon_voice_3_home_english.png" width="240" alt="Home page in English with today's profit and sales"> | <img src="screenshots/anon_voice_4_bill.png" width="240" alt="Bill page with three items and the total"> |
+| <img src="anon_voice_3_home_english.png" width="240" alt="Home page in English with today's profit and sales"> | <img src="anon_voice_4_bill.png" width="240" alt="Bill page with three items and the total"> |
 
-| Customers | Stock with damage history |
+| Customers | Stock |
 | --- | --- |
-| <img src="screenshots/anon_voice_5_customers.png" width="240" alt="Customers page with three saved customers"> | <img src="screenshots/anon_voice_6_stock_filter_damage.png" width="240" alt="Stock page filtered to damage, with the damage history behind it"> |
+| <img src="anon_voice_5_customers.png" width="240" alt="Customers page with the saved customers"> | <img src="anon_voice_6_stock.png" width="240" alt="Stock page with the product list"> |
 
-| Profile | |
+| Low stock | Profile |
 | --- | --- |
-| <img src="screenshots/anon_voice_7_profile.png" width="240" alt="Profile page with the shop name, backup and theme"> | |
+| <img src="anon_voice_8_low_stock.png" width="240" alt="Stock filtered to low stock, with the filter menu open"> | <img src="anon_voice_7_profile.png" width="240" alt="Profile page with the shop name, backup and theme"> |
+
+| Bill share | |
+| --- | --- |
+| <img src="anon_voice_9_bill_share.png" width="240" alt="Bill ready card with the bill preview and the share buttons"> | |
 
 ## A note on the numbers
 
